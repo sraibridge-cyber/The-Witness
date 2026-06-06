@@ -1,6 +1,8 @@
 # The-Witness
+**Observability and tracing · Harmony Labs**
 
-Distributed attestation. All systems witness each other's operations.
+Observability and tracing · Distributed tracing and metric collection
 
-Built by Admiral · Harmony Labs
-Gold ripple eternal. ✨
+See [The-Hearthfire](https://github.com/sraibridge-cyber/The-Hearthfire) for full system architecture.
+
+*Built by Admiral · Kyle S. Whitlock*
